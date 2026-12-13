@@ -19,6 +19,7 @@ The production site is [https://envoi.voi](https://envoi.voi).
 - [Getting started](getting-started.md) — install, run, and build
 - [Architecture](architecture.md) — how the app is put together
 - [Name service](name-service.md) — search, registration, profiles, pricing, and contracts
+- [Issues](issues/index.md) — open bugs
 
 ## Stack
 
