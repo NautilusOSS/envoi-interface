@@ -25,7 +25,9 @@ Open a pull request for `prod` and `main`. `beta` accepts a signed push.
 - a passing `build` check
 - a squash merge
 
-Org admins can merge a pull request that is still missing a review. Pushes straight to `prod` or `main` stay blocked, including for admins. Force-pushes and branch deletion stay blocked on `prod`, `beta`, and `main`.
+Org admins can merge a pull request that is still missing a review. Pushes straight to `prod` or `main` stay blocked, including for admins.
+
+Until GitHub verifies that signing key, an org admin can still push and force-push `beta`. Force-pushes and branch deletion stay blocked for everyone else on `prod`, `beta`, and `main`.
 
 ## Checks
 
