@@ -67,7 +67,7 @@ Base price for a `.voi` name is **2000** (whole VOI, before decimals). A subname
 | 5 | ×2 | 4,000 |
 | 6 or more | ×1 | 2,000 |
 
-The screen shows that yearly figure times the selected duration. The register transaction then takes that displayed total, multiplies by the duration again, and scales by `10 ** decimals` (6 for wrapped VOI) before `deposit` and `arc200_approve`. A 2-year registration therefore approves four times the one-year display price.
+The screen shows that yearly figure times the selected duration. The register transaction scales that displayed total by `10 ** decimals` (6 for wrapped VOI) for `deposit` and `arc200_approve`.
 
 ## Profile
 

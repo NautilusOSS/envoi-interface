@@ -376,7 +376,7 @@ const RegisterName: React.FC = () => {
       };
 
       const priceBI = BigInt(
-        new BigNumber(price * duration)
+        new BigNumber(price)
           .multipliedBy(new BigNumber(10).pow(tok.decimals))
           .toFixed(0)
       );
@@ -482,9 +482,7 @@ const RegisterName: React.FC = () => {
             ...txnO,
             payment: 28502,
             note: new TextEncoder().encode(
-              `envoi arc200_approve ${
-                price * duration
-              } ${paymentTokenSymbol} spending for ${name}.${parentName} payment to ${algosdk.getApplicationAddress(
+              `envoi arc200_approve ${price} ${paymentTokenSymbol} spending for ${name}.${parentName} payment to ${algosdk.getApplicationAddress(
                 vns.registrar
               )}`
             ),
