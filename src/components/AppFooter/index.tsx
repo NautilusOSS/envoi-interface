@@ -89,8 +89,13 @@ const AppFooter: React.FC<AppFooterProps> = ({ network }) => {
           }}
         >
           {networkLabel}
-          {" · "}
-          Transactions are signed in your wallet.
+          <Box
+            component="span"
+            sx={{ display: { xs: "none", sm: "inline" } }}
+          >
+            {" · "}
+            Transactions are signed in your wallet.
+          </Box>
           {" · "}
           <Box component="button" type="button" onClick={() => setWhatsNewOpen(true)} sx={footerButtonSx}>
             What's new
