@@ -45,7 +45,7 @@ The account drawer is not a set of routes. **View Profile** goes to `/#/<primary
 - **Staking Contracts** opens `StakingModal` (staking registrar registrations).
 - **Reservations** appears only when the connected address is listed in `src/constants/rsvps.ts`.
 - The settings menu switches light and dark theme, picks a payment asset, shows deployed contract ids, and disconnects the wallet.
-- The drawer footer shows `envoi ver 1.7`, from `currentVersion` and `deploymentVersion` in `src/contants/versions.ts`.
+- The account drawer shows the app version from `appVersion` in `src/contants/versions.ts`. The page footer shows the same version, the network, and the git commit.
 
 `Cmd+K` / `Ctrl+K` opens `GlobalSearchModal` (`src/hooks/useKeyboardShortcut.ts`).
 

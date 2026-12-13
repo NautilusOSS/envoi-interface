@@ -54,7 +54,7 @@ import {
   stringToUint8Array,
   uint8ArrayToBigInt,
 } from "@/utils/namehash";
-import { currentVersion, deploymentVersion } from "@/contants/versions";
+import { appVersion } from "@/contants/versions";
 import { useName } from "@/hooks/useName";
 import ReservationsModal from "@/components/ReservationsModal";
 import { rsvps } from "@/constants/rsvps";
@@ -69,6 +69,7 @@ import CollectionsIcon from "@mui/icons-material/Collections";
 import CollectionsModal from "@/components/CollectionsModal";
 import AccountBalanceIcon from "@mui/icons-material/AccountBalance";
 import StakingModal from "@/components/StakingModal";
+import AppFooter from "@/components/AppFooter";
 
 export const DEFAULT_PAYMENT_METHOD = "VOI";
 
@@ -1166,7 +1167,7 @@ const EnvoiLayout: React.FC<EnvoiLayoutProps> = ({ children }) => {
                 opacity: 0.7,
               }}
             >
-              envoi ver {currentVersion}.{deploymentVersion}
+              {appVersion}
             </Typography>
           </Box>
         </Container>
@@ -1433,6 +1434,8 @@ const EnvoiLayout: React.FC<EnvoiLayoutProps> = ({ children }) => {
       >
         {children}
       </Box>
+
+      <AppFooter network={selectedNetwork} />
     </Box>
   );
 };
