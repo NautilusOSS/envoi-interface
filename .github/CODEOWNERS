@@ -1,0 +1,15 @@
+# Registration, pricing, payments, and contract clients.
+
+/src/clients/ @temptemp3
+/src/config/ @temptemp3
+/src/constants/ @temptemp3
+/src/contants/ @temptemp3
+/src/hooks/useNameRegistration.tsx @temptemp3
+/src/hooks/useNameRegistry.ts @temptemp3
+/src/pages/RegisterName.tsx @temptemp3
+/src/pages/RegisterName/ @temptemp3
+/src/services/registrar.ts @temptemp3
+/src/services/registry.ts @temptemp3
+/src/services/reverseRegistrar.ts @temptemp3
+/src/utils/price.ts @temptemp3
+/src/components/PaymentCurrencyRadio/ @temptemp3
